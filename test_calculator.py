@@ -1,6 +1,6 @@
 import unittest
 
-from calculator import add, divide, subtract
+from calculator import add, divide, parse_finite_float, subtract
 
 
 class CalculatorTests(unittest.TestCase):
@@ -19,6 +19,14 @@ class CalculatorTests(unittest.TestCase):
     def test_divide_by_zero(self):
         with self.assertRaises(ZeroDivisionError):
             divide(10, 0)
+
+    def test_parse_finite_float_rejects_nan(self):
+        with self.assertRaises(ValueError):
+            parse_finite_float("nan")
+
+    def test_parse_finite_float_rejects_infinity(self):
+        with self.assertRaises(ValueError):
+            parse_finite_float("inf")
 
 
 if __name__ == "__main__":

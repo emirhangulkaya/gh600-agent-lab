@@ -1,3 +1,13 @@
+import math
+
+
+def parse_finite_float(value: str) -> float:
+    number = float(value)
+    if not math.isfinite(number):
+        raise ValueError("Sayi sonlu olmalidir.")
+    return number
+
+
 def add(a: float, b: float) -> float:
     return a + b
 
@@ -14,9 +24,9 @@ def divide(a: float, b: float) -> float:
 
 if __name__ == "__main__":
     try:
-        first = float(input("Ilk sayi: "))
+        first = parse_finite_float(input("Ilk sayi: "))
         operator = input("Islem (+, - veya /): ").strip()
-        second = float(input("Ikinci sayi: "))
+        second = parse_finite_float(input("Ikinci sayi: "))
 
         if operator == "+":
             print(add(first, second))

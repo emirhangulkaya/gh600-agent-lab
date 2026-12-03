@@ -4,9 +4,9 @@
       "command": "npx",
       "args": [
         "-y",
-        "@modelcontextprotocol/server-git",
+        "@modelcontextprotocol/server-git@2025.1.14",
         "--repository",
-        "C:/Users/emirh/gh600-agent-lab"
+        ""
       ]
     }
   }
