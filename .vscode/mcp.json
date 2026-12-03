@@ -1,0 +1,13 @@
+﻿{
+  "servers": {
+    "git-local": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@modelcontextprotocol/server-git",
+        "--repository",
+        "C:/Users/emirh/gh600-agent-lab"
+      ]
+    }
+  }
+}
